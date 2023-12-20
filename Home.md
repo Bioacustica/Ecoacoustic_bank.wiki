@@ -1,5 +1,3 @@
-Welcome to the Ecoacustic_bank wiki!
-
 # Table of Contents
 
 1. [Description](https://github.com/Bioacustica/Ecoacustic_bank/wiki/1.-Description)
