@@ -4,4 +4,4 @@
 2. [Installation](https://github.com/Bioacustica/Ecoacustic_bank/wiki/2.-Installation)
 3. [Usage](https://github.com/Bioacustica/Ecoacustic_bank/wiki/3.-Usage)
 4. [Files Formats](https://github.com/Bioacustica/Ecoacustic_bank/wiki/4.-Files-Formats)
-5. [Citation](#citation)
+5. [Citation](https://github.com/Bioacustica/Ecoacustic_bank/wiki/Citation)
